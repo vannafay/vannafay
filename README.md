@@ -49,5 +49,5 @@ A Java point-and-click adventure game inspired by *The Lone Ranger* and develope
 ## 📫 Connect With Me
 
 - Explore my work here on [GitHub](https://github.com/vannafay)
-- Find me on [Linkedin!](www.linkedin.com/in/savannah-heafner)
+- Find me on Linkedin! @ www.linkedin.com/in/savannah-heafner
 - Open to software engineering, data, and technology internship opportunities
