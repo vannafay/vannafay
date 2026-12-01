@@ -30,4 +30,39 @@ A curated collection of Java projects demonstrating foundational data structures
 
 A class project built with React and Vite that simulates making and selling Bananaade while tracking ingredients, prepared drinks, and income.
 
-Highlight
+**Highlights:**
+
+- Created reusable functional React components
+- Managed application data with React state hooks
+- Passed data and event handlers between components using props
+- Implemented inventory, production, and sales logic
+- Used conditional styling to identify low inventory
+
+**Technologies:** React, JavaScript, Vite, CSS
+
+### 🤠 Wild West Adventure Game
+
+A Java point-and-click adventure game inspired by *The Lone Ranger* and developed as my first major programming project.
+
+**Highlights:**
+
+- Designed decision-based gameplay with multiple player interactions
+- Implemented inventory management and life tracking
+- Created an interactive graphical user interface with event handling
+- Applied object-oriented programming to organize game logic and behavior
+
+**Technologies:** Java, Object-Oriented Programming, GUI Development
+
+## 🌱 Currently
+
+- Strengthening my knowledge of data structures and algorithms
+- Building projects with Java, Python, JavaScript, and React
+- Developing my software engineering and systems programming skills
+- Expanding my portfolio with clearly documented technical projects
+- Seeking internship opportunities where I can contribute and continue learning
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/savannah-heafner)
+- Explore my repositories and projects here on GitHub
+- Open to software engineering, data, and technology internship opportunities
